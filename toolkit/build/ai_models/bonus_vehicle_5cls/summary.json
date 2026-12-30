@@ -1,0 +1,26 @@
+{
+  "exp": "bonus_vehicle_5cls",
+  "arch": "mbconv_48k",
+  "task": "vehicle_5cls",
+  "bytes": 56988,
+  "layers": 19,
+  "max_logit_diff": 0.812,
+  "full_val_qat_f1_58": 0.5438,
+  "full_val_qat_p_58": 0.5719,
+  "full_val_qat_r_58": 0.5183,
+  "full_val_qat_p_72": 0.7089,
+  "full_val_qat_r_72": 0.3832,
+  "full_val_cls_rec": [
+    0.413,
+    0.477,
+    0.662,
+    0.656,
+    0.336
+  ],
+  "int8_1500_f1_58": 0.5387,
+  "int8_1500_p_58": 0.5774,
+  "int8_1500_r_58": 0.505,
+  "int8_1500_p_72": 0.6993,
+  "int8_1500_r_72": 0.3531,
+  "lv_indoor_max_fg": 0.172
+}

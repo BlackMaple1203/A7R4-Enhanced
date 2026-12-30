@@ -1,0 +1,33 @@
+{
+  "exp": "exp8_gm_fgkd_120x80",
+  "arch": "gm_120x80_76k",
+  "task": "bird_car_plane",
+  "bytes": 91180,
+  "layers": 23,
+  "max_logit_diff": 0.938,
+  "bias_deltas": [
+    0.2,
+    -3.35,
+    0.55,
+    -3.15
+  ],
+  "full_val_qat_f1_58": 0.5344,
+  "full_val_qat_p_58": 0.6101,
+  "full_val_qat_r_58": 0.4755,
+  "full_val_qat_p_72": 0.6959,
+  "full_val_qat_r_72": 0.3787,
+  "cam_ge8_f1_58": 0.5617,
+  "cam_ge8_p_58": 0.5874,
+  "cam_ge8_r_58": 0.5381,
+  "full_val_cls_rec": [
+    0.067,
+    0.53,
+    0.419
+  ],
+  "int8_1500_f1_58": 0.5,
+  "int8_1500_p_58": 0.5924,
+  "int8_1500_r_58": 0.4325,
+  "int8_1500_p_72": 0.7008,
+  "int8_1500_r_72": 0.3532,
+  "lv_indoor_max_fg": 0.003
+}

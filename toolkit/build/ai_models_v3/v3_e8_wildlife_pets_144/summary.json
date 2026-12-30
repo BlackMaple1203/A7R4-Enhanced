@@ -1,0 +1,56 @@
+{
+  "exp": "v3_e8_wildlife_pets_144",
+  "arch": "v3_spd_p2p3p4_144x96",
+  "task": "wildlife_pets_v3",
+  "in_wh": [
+    144,
+    96
+  ],
+  "grid_wh": [
+    36,
+    24
+  ],
+  "bytes": 52412,
+  "layers": 26,
+  "py_det_crc32": "0x112b8694",
+  "max_logit_diff": 0.812,
+  "bias_deltas": [
+    0.5,
+    -0.8,
+    -0.6,
+    0.0,
+    0.55
+  ],
+  "val_qat_f1_58": 0.5842,
+  "val_qat_p_58": 0.7253,
+  "val_qat_r_58": 0.489,
+  "val_qat_fp_58": 186,
+  "val_qat_p_72": 0.8101,
+  "val_qat_r_72": 0.4333,
+  "val_qat_fp_72": 102,
+  "small_r_58": 0.14,
+  "small_r_45": 0.14,
+  "med_r_58": 0.325,
+  "large_r_58": 0.548,
+  "cls_rec": [
+    0.097,
+    0.283,
+    0.114,
+    0.711
+  ],
+  "sahi_f1": 0.5747,
+  "sahi_p": 0.5788,
+  "sahi_r": 0.5707,
+  "sahi_tp": 573,
+  "sahi_fp": 417,
+  "sahi_small_r": 0.175,
+  "sahi_med_r": 0.448,
+  "sahi_large_r": 0.625,
+  "int8_f1_58": 0.6236,
+  "int8_p_58": 0.8862,
+  "int8_r_58": 0.4811,
+  "int8_small_r": 0.123,
+  "int8_med_r": 0.325,
+  "int8_large_r": 0.54,
+  "lv_indoor_max_fg": 0.031
+}

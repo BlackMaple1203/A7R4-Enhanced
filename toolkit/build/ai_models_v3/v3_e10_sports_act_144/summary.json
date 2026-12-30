@@ -1,0 +1,54 @@
+{
+  "exp": "v3_e10_sports_act_144",
+  "arch": "v3_spd_p2p3p4_144x96",
+  "task": "sports_action_v3",
+  "in_wh": [
+    144,
+    96
+  ],
+  "grid_wh": [
+    36,
+    24
+  ],
+  "bytes": 52372,
+  "layers": 26,
+  "py_det_crc32": "0x54a76810",
+  "max_logit_diff": 1.625,
+  "bias_deltas": [
+    -0.65,
+    0.45,
+    -0.8,
+    0.05
+  ],
+  "val_qat_f1_58": 0.7843,
+  "val_qat_p_58": 0.7518,
+  "val_qat_r_58": 0.8198,
+  "val_qat_fp_58": 742,
+  "val_qat_p_72": 0.8043,
+  "val_qat_r_72": 0.7588,
+  "val_qat_fp_72": 506,
+  "small_r_58": 0.527,
+  "small_r_45": 0.644,
+  "med_r_58": 0.663,
+  "large_r_58": 0.881,
+  "cls_rec": [
+    0.825,
+    0.134,
+    0.042
+  ],
+  "sahi_f1": 0.7817,
+  "sahi_p": 0.711,
+  "sahi_r": 0.8679,
+  "sahi_tp": 2379,
+  "sahi_fp": 967,
+  "sahi_small_r": 0.638,
+  "sahi_med_r": 0.76,
+  "sahi_large_r": 0.912,
+  "int8_f1_58": 0.8306,
+  "int8_p_58": 0.8443,
+  "int8_r_58": 0.8172,
+  "int8_small_r": 0.505,
+  "int8_med_r": 0.657,
+  "int8_large_r": 0.881,
+  "lv_indoor_max_fg": 0.024
+}

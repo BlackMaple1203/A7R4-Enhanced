@@ -1,0 +1,50 @@
+{
+  "exp": "v31_air_gm_144_s4",
+  "arch": "v3_air_gm_144x96",
+  "task": "aircraft_pro_v3",
+  "in_wh": [
+    144,
+    96
+  ],
+  "grid_wh": [
+    36,
+    24
+  ],
+  "bytes": 75356,
+  "layers": 24,
+  "py_det_crc32": "0xbe7924dc",
+  "max_logit_diff": 0.562,
+  "bias_deltas": [
+    2.5,
+    -0.7
+  ],
+  "val_qat_f1_58": 0.5535,
+  "val_qat_p_58": 0.7097,
+  "val_qat_r_58": 0.4536,
+  "val_qat_fp_58": 18,
+  "val_qat_p_72": 0.96,
+  "val_qat_r_72": 0.2474,
+  "val_qat_fp_72": 1,
+  "small_r_58": 0.0,
+  "small_r_45": 0.0,
+  "med_r_58": 0.286,
+  "large_r_58": 0.526,
+  "cls_rec": [
+    0.454
+  ],
+  "sahi_f1": 0.5412,
+  "sahi_p": 0.6301,
+  "sahi_r": 0.4742,
+  "sahi_tp": 46,
+  "sahi_fp": 27,
+  "sahi_small_r": 0.0,
+  "sahi_med_r": 0.429,
+  "sahi_large_r": 0.526,
+  "int8_f1_58": 0.5915,
+  "int8_p_58": 0.9333,
+  "int8_r_58": 0.433,
+  "int8_small_r": 0.0,
+  "int8_med_r": 0.286,
+  "int8_large_r": 0.5,
+  "lv_indoor_max_fg": 0.002
+}

@@ -1,0 +1,54 @@
+{
+  "exp": "v3_e7_bcp_univ_144",
+  "arch": "v3_spd_p2p3p4_144x96",
+  "task": "bird_car_plane_v3",
+  "in_wh": [
+    144,
+    96
+  ],
+  "grid_wh": [
+    36,
+    24
+  ],
+  "bytes": 52372,
+  "layers": 26,
+  "py_det_crc32": "0xf2dcd243",
+  "max_logit_diff": 0.75,
+  "bias_deltas": [
+    0.2,
+    -0.85,
+    0.8,
+    -0.7
+  ],
+  "val_qat_f1_58": 0.5311,
+  "val_qat_p_58": 0.6118,
+  "val_qat_r_58": 0.4693,
+  "val_qat_fp_58": 257,
+  "val_qat_p_72": 0.7204,
+  "val_qat_r_72": 0.3882,
+  "val_qat_fp_72": 130,
+  "small_r_58": 0.194,
+  "small_r_45": 0.247,
+  "med_r_58": 0.371,
+  "large_r_58": 0.619,
+  "cls_rec": [
+    0.195,
+    0.479,
+    0.577
+  ],
+  "sahi_f1": 0.5353,
+  "sahi_p": 0.534,
+  "sahi_r": 0.5365,
+  "sahi_tp": 463,
+  "sahi_fp": 404,
+  "sahi_small_r": 0.282,
+  "sahi_med_r": 0.445,
+  "sahi_large_r": 0.675,
+  "int8_f1_58": 0.5913,
+  "int8_p_58": 0.8163,
+  "int8_r_58": 0.4635,
+  "int8_small_r": 0.182,
+  "int8_med_r": 0.362,
+  "int8_large_r": 0.616,
+  "lv_indoor_max_fg": 0.019
+}

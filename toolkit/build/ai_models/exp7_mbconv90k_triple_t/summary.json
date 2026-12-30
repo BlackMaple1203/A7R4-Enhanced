@@ -1,0 +1,24 @@
+{
+  "exp": "exp7_mbconv90k_triple_t",
+  "arch": "mbconv_60k",
+  "task": "bird_car_plane",
+  "bytes": 91752,
+  "layers": 22,
+  "max_logit_diff": 1.438,
+  "full_val_qat_f1_58": 0.5275,
+  "full_val_qat_p_58": 0.5924,
+  "full_val_qat_r_58": 0.4755,
+  "full_val_qat_p_72": 0.7258,
+  "full_val_qat_r_72": 0.3407,
+  "full_val_cls_rec": [
+    0.276,
+    0.468,
+    0.613
+  ],
+  "int8_1500_f1_58": 0.4513,
+  "int8_1500_p_58": 0.51,
+  "int8_1500_r_58": 0.4048,
+  "int8_1500_p_72": 0.6789,
+  "int8_1500_r_72": 0.2937,
+  "lv_indoor_max_fg": 0.103
+}

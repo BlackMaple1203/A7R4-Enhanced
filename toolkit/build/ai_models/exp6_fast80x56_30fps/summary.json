@@ -1,0 +1,24 @@
+{
+  "exp": "exp6_fast80x56_30fps",
+  "arch": "fast_80x56_40k",
+  "task": "bird_car_plane",
+  "bytes": 62488,
+  "layers": 18,
+  "max_logit_diff": 1.75,
+  "full_val_qat_f1_58": 0.458,
+  "full_val_qat_p_58": 0.5409,
+  "full_val_qat_r_58": 0.3971,
+  "full_val_qat_p_72": 0.6873,
+  "full_val_qat_r_72": 0.2586,
+  "full_val_cls_rec": [
+    0.152,
+    0.389,
+    0.613
+  ],
+  "int8_1500_f1_58": 0.4211,
+  "int8_1500_p_58": 0.5301,
+  "int8_1500_r_58": 0.3492,
+  "int8_1500_p_72": 0.6854,
+  "int8_1500_r_72": 0.2421,
+  "lv_indoor_max_fg": 0.088
+}

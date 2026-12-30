@@ -1,0 +1,56 @@
+{
+  "exp": "v3_e9_motorsport_144",
+  "arch": "v3_spd_p2p3p4_144x96",
+  "task": "motorsport_v3",
+  "in_wh": [
+    144,
+    96
+  ],
+  "grid_wh": [
+    36,
+    24
+  ],
+  "bytes": 52412,
+  "layers": 26,
+  "py_det_crc32": "0xf5b3cc22",
+  "max_logit_diff": 1.125,
+  "bias_deltas": [
+    0.3,
+    0.4,
+    0.2,
+    -0.4,
+    0.2
+  ],
+  "val_qat_f1_58": 0.5803,
+  "val_qat_p_58": 0.6466,
+  "val_qat_r_58": 0.5263,
+  "val_qat_fp_58": 328,
+  "val_qat_p_72": 0.7448,
+  "val_qat_r_72": 0.4377,
+  "val_qat_fp_72": 171,
+  "small_r_58": 0.193,
+  "small_r_45": 0.241,
+  "med_r_58": 0.418,
+  "large_r_58": 0.628,
+  "cls_rec": [
+    0.499,
+    0.304,
+    0.515,
+    0.461
+  ],
+  "sahi_f1": 0.6014,
+  "sahi_p": 0.6129,
+  "sahi_r": 0.5904,
+  "sahi_tp": 673,
+  "sahi_fp": 425,
+  "sahi_small_r": 0.283,
+  "sahi_med_r": 0.514,
+  "sahi_large_r": 0.676,
+  "int8_f1_58": 0.6436,
+  "int8_p_58": 0.8414,
+  "int8_r_58": 0.5211,
+  "int8_small_r": 0.207,
+  "int8_med_r": 0.402,
+  "int8_large_r": 0.622,
+  "lv_indoor_max_fg": 0.007
+}
